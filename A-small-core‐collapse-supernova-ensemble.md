@@ -1,0 +1,1 @@
+Using the code GenASiS and a SummitPlus allocation, a small ensemble of core-collapse supernova simulations was obtained on Summit at the Oak Ridge Leadership Computing Facility (OLCF).
